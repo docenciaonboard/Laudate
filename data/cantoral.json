@@ -17119,10 +17119,17 @@
    "id": "l-zce5tk4r6m1",
    "name": "Misa domingo 06/12",
    "date": "2026-12-06",
-   "items": [],
+   "items": [
+    {
+     "id": "s-sjjy6porwvc",
+     "songId": "c-vine-a-alabar-a-dios",
+     "moment": "Entrada",
+     "transpose": 0
+    }
+   ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:08:58.936Z"
+   "updatedAt": "2026-12-03T00:09:15.816Z"
   }
  ],
- "publishedAt": "2026-12-03T00:09:01.977Z"
+ "publishedAt": "2026-12-03T00:09:18.851Z"
 }
