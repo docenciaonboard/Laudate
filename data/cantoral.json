@@ -17124,7 +17124,7 @@
      "id": "s-sjjy6porwvc",
      "songId": "c-vine-a-alabar-a-dios",
      "moment": "Entrada",
-     "transpose": -3
+     "transpose": 0
     },
     {
      "id": "s-fiswlpgsxxc",
@@ -17173,5 +17173,5 @@
    "updatedAt": "2026-12-03T00:15:06.697Z"
   }
  ],
- "publishedAt": "2026-12-03T00:23:37.690Z"
+ "publishedAt": "2026-12-03T00:24:38.113Z"
 }
