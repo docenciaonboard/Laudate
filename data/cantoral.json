@@ -17161,11 +17161,17 @@
      "songId": "c-alma-misionera",
      "moment": "Comunión",
      "transpose": 0
+    },
+    {
+     "id": "s-j6vr62czfm1",
+     "songId": "c-la-elegida",
+     "moment": "Salida",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:12:54.432Z"
+   "updatedAt": "2026-12-03T00:15:06.697Z"
   }
  ],
- "publishedAt": "2026-12-03T00:12:57.477Z"
+ "publishedAt": "2026-12-03T00:15:09.748Z"
 }
