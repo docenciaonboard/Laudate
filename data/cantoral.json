@@ -17149,11 +17149,17 @@
      "songId": "c-santo-santo-santo-2",
      "moment": "Santo",
      "transpose": 0
+    },
+    {
+     "id": "s-v2ndak8w909",
+     "songId": "c-cordero-de-dios-capilla-cordero-de-dios-quequitaselpecaaado",
+     "moment": "Cordero",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:12:06.808Z"
+   "updatedAt": "2026-12-03T00:12:38.169Z"
   }
  ],
- "publishedAt": "2026-12-03T00:12:09.846Z"
+ "publishedAt": "2026-12-03T00:12:41.219Z"
 }
