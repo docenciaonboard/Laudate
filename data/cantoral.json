@@ -17155,11 +17155,17 @@
      "songId": "c-cordero-de-dios-capilla-cordero-de-dios-quequitaselpecaaado",
      "moment": "Cordero",
      "transpose": 0
+    },
+    {
+     "id": "s-ziwlql6wlk0",
+     "songId": "c-alma-misionera",
+     "moment": "Comunión",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:12:38.169Z"
+   "updatedAt": "2026-12-03T00:12:54.432Z"
   }
  ],
- "publishedAt": "2026-12-03T00:12:41.219Z"
+ "publishedAt": "2026-12-03T00:12:57.477Z"
 }
