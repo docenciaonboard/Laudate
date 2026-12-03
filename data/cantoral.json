@@ -17131,11 +17131,17 @@
      "songId": "c-senor-ten-piedad-senor-ten-piedad-de-nosotros",
      "moment": "Perdón",
      "transpose": 0
+    },
+    {
+     "id": "s-qe8oothtt5s",
+     "songId": "c-aleluya-aleluya-aleluya-aleluya-aleluya",
+     "moment": "Aleluya",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:10:03.840Z"
+   "updatedAt": "2026-12-03T00:10:44.320Z"
   }
  ],
- "publishedAt": "2026-12-03T00:10:06.887Z"
+ "publishedAt": "2026-12-03T00:10:47.361Z"
 }
