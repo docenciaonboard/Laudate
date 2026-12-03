@@ -17137,11 +17137,17 @@
      "songId": "c-aleluya-aleluya-aleluya-aleluya-aleluya",
      "moment": "Aleluya",
      "transpose": 0
+    },
+    {
+     "id": "s-ewda1s5vaew",
+     "songId": "c-recibe-oh-dios-eterno",
+     "moment": "Ofertorio",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:10:44.320Z"
+   "updatedAt": "2026-12-03T00:11:53.336Z"
   }
  ],
- "publishedAt": "2026-12-03T00:10:47.361Z"
+ "publishedAt": "2026-12-03T00:11:56.386Z"
 }
