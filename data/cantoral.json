@@ -17125,11 +17125,17 @@
      "songId": "c-vine-a-alabar-a-dios",
      "moment": "Entrada",
      "transpose": 0
+    },
+    {
+     "id": "s-fiswlpgsxxc",
+     "songId": "c-senor-ten-piedad-senor-ten-piedad-de-nosotros",
+     "moment": "Perdón",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T00:09:15.816Z"
+   "updatedAt": "2026-12-03T00:10:03.840Z"
   }
  ],
- "publishedAt": "2026-12-03T00:09:18.851Z"
+ "publishedAt": "2026-12-03T00:10:06.887Z"
 }
