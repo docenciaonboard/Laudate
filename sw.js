@@ -1,5 +1,5 @@
-// Laudate service worker — versión d2562ebffa
-const CACHE = 'laudate-d2562ebffa';
+// Laudate service worker — versión 06e16490db
+const CACHE = 'laudate-06e16490db';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png?v=3', './icons/icon-512.png?v=3', './icons/maskable-512.png?v=3', './icons/apple-touch-icon.png?v=3'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
@@ -13,6 +13,7 @@ self.addEventListener('fetch', (e) => {
   const isFont = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (url.origin !== location.origin && !isFont) return;
   if (url.pathname.includes('/data/')) return; // la publicación de cantos siempre se pide a la red
+  if (url.pathname.includes('/fieles/')) return; // la app de los fieles tiene su propio service worker
   e.respondWith(caches.open(CACHE).then(async (cache) => {
     const key = req.mode === 'navigate' ? './index.html' : req;
     const cached = await cache.match(key);
