@@ -1,7 +1,7 @@
 {
  "app": "laudate-fieles",
  "format": 1,
- "editadoAt": "2026-12-04T04:51:03.243Z",
+ "editadoAt": "2026-12-04T04:51:49.592Z",
  "parroquia": "Parroquia Ntra Sra del Valle",
  "pin": "l-zce5tk4r6m1",
  "listas": [
@@ -528,7 +528,15 @@
    ]
   }
  ],
- "anuncios": [],
+ "anuncios": [
+  {
+   "id": "a-x0ox04bacwt",
+   "titulo": "Misas de Adviento",
+   "texto": "prueba",
+   "hasta": "2026-12-07",
+   "destacado": true
+  }
+ ],
  "anunciantes": [],
- "publishedAt": "2026-12-04T04:51:07.427Z"
+ "publishedAt": "2026-12-04T04:51:53.945Z"
 }
