@@ -1,8 +1,8 @@
 {
  "app": "laudate-fieles",
  "format": 1,
- "editadoAt": "",
- "parroquia": "",
+ "editadoAt": "2026-12-04T04:50:54.132Z",
+ "parroquia": "Parroquia Ntra Sra del Valle",
  "pin": "",
  "listas": [
   {
@@ -530,5 +530,5 @@
  ],
  "anuncios": [],
  "anunciantes": [],
- "publishedAt": "2026-12-04T04:50:29.639Z"
+ "publishedAt": "2026-12-04T04:50:59.140Z"
 }
