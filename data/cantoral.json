@@ -17129,62 +17129,63 @@
  ],
  "setlists": [
   {
-   "id": "l-zce5tk4r6m1",
    "name": "Misa domingo 06/12",
    "date": "2026-12-06",
+   "id": "l-zce5tk4r6m1",
    "items": [
     {
      "id": "s-sjjy6porwvc",
-     "songId": "c-vine-a-alabar-a-dios",
      "moment": "Entrada",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-vine-a-alabar-a-dios"
     },
     {
      "id": "s-ua2twpmora1",
-     "songId": "s-xbhoc26gryp",
      "moment": "Perdón",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "s-xbhoc26gryp"
     },
     {
      "id": "s-qe8oothtt5s",
-     "songId": "c-aleluya-aleluya-aleluya-aleluya-aleluya",
      "moment": "Aleluya",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-aleluya-aleluya-aleluya-aleluya-aleluya"
     },
     {
      "id": "s-ewda1s5vaew",
-     "songId": "c-recibe-oh-dios-eterno",
      "moment": "Ofertorio",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-recibe-oh-dios-eterno"
     },
     {
-     "id": "s-5k8sr6mvkt4",
-     "songId": "c-santo-santo-santo-2",
+     "id": "s-b9cjidgarl4",
      "moment": "Santo",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-santo-santo-es-el-senor-mi"
     },
     {
      "id": "s-v2ndak8w909",
-     "songId": "c-cordero-de-dios-capilla-cordero-de-dios-quequitaselpecaaado",
      "moment": "Cordero",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-cordero-de-dios-capilla-cordero-de-dios-quequitaselpecaaado"
     },
     {
      "id": "s-ziwlql6wlk0",
-     "songId": "c-alma-misionera",
      "moment": "Comunión",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-alma-misionera"
     },
     {
      "id": "s-j6vr62czfm1",
-     "songId": "c-la-elegida",
      "moment": "Salida",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-la-elegida"
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-03T01:02:47.833Z"
+   "updatedAt": "2026-12-04T05:19:31.624Z"
   }
  ],
- "publishedAt": "2026-12-03T01:02:50.870Z"
+ "borradas": {},
+ "publishedAt": "2026-12-04T11:19:11.824Z"
 }
