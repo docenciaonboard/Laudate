@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laudate · Fieles</title>
+<meta name="theme-color" content="#8A1C3A">
+<meta name="description" content="Los cantos de la Misa, los anuncios de la parroquia y quienes la acompañan.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=1">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fieles">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--paper:#EEF0F3;--surface:#FFF;--sunk:#E3E6EB;--ink:#161A22;--muted:#5A6272;--line:#D3D8E0;--accent:#8A1C3A;--accent-ink:#FFF;--accent-soft:#F5E4E9;
+  --f-display:'Alegreya',Georgia,serif;--f-ui:'Alegreya Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--fs:21px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0F1217;--surface:#171B22;--sunk:#0B0D11;--ink:#E9ECF1;--muted:#9AA2B1;--line:#2A303B;--accent:#E58AA3;--accent-ink:#22070F;--accent-soft:#3A1822;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#0F1217;--surface:#171B22;--sunk:#0B0D11;--ink:#E9ECF1;--muted:#9AA2B1;--line:#2A303B;--accent:#E58AA3;--accent-ink:#22070F;--accent-soft:#3A1822;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-ui);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+a{color:var(--accent)}
+.wrap{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 14px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 96px) max(16px,env(safe-area-inset-left,0px))}
+.kicker{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0}
+h1{font-family:var(--f-display);font-size:2rem;font-weight:800;line-height:1.05;margin:.1em 0 0}
+h2{font-family:var(--f-display);font-size:1.5rem;font-weight:700;margin:0;line-height:1.15}
+.muted{color:var(--muted)}
+.small{font-size:.875rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-weight:700;font-size:1rem;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn[aria-pressed=true],.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.toolbar{position:sticky;top:0;z-index:5;background:var(--paper);padding:8px 0;margin:0 -2px;display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.9rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip[aria-current=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.song{scroll-margin-top:70px}
+.moment{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+.lyrics{font-size:var(--fs);line-height:1.45;margin-top:10px}
+.lyrics p{margin:0}
+.lyrics .t{font-size:.62em;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:.5em}
+.lyrics .c{font-weight:700;border-left:3px solid var(--accent);padding-left:.6em}
+.lyrics .g{height:.8em}
+.ad.featured{border:2px solid var(--accent)}
+.ad p{white-space:pre-wrap;margin:.35em 0 0;font-size:1.05rem;line-height:1.45}
+.sponsor{display:flex;gap:14px;align-items:flex-start}
+.sponsor img,.sponsor .ph{width:72px;height:72px;border-radius:14px;object-fit:cover;flex:none;background:var(--sunk);border:1px solid var(--line)}
+.sponsor .ph{display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:1.8rem;font-weight:800;color:var(--muted)}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav.tabs .in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
+nav.tabs button{background:none;border:0;height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.8rem;font-weight:700;color:var(--muted);cursor:pointer}
+nav.tabs button[aria-current=page]{color:var(--accent)}
+nav.tabs svg,.btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn svg{width:18px;height:18px}
+.notice{background:var(--accent-soft);border-radius:14px;padding:12px 14px;font-weight:600}
+.empty{text-align:center;padding:40px 10px}
+select.field{font:inherit;font-size:1rem;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header style="margin-bottom:12px">
+    <p class="kicker" id="parroquia">Laudate</p>
+    <h1 id="title">Cantos de la Misa</h1>
+    <p class="muted small" id="status" style="margin:.35em 0 0" aria-live="polite"></p>
+  </header>
+  <main id="main"></main>
+</div>
+<nav class="tabs" aria-label="Secciones"><div class="in">
+  <button type="button" data-tab="cantos"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Cantos</button>
+  <button type="button" data-tab="anuncios"><svg viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>Anuncios</button>
+  <button type="button" data-tab="anunciantes"><svg viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15z"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg>Anunciantes</button>
+</div></nav>
+<script>
+(function () {
+  'use strict';
+  var DATA_URL = '../data/fieles.json';
+  var CACHE_KEY = 'laudate-fieles:datos';
+  var PREFS_KEY = 'laudate-fieles:prefs';
+  var state = { data: null, tab: 'cantos', listId: '', online: true, loading: true, err: '' };
+  var prefs = { fs: 21, theme: 'auto', awake: false };
+  try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREFS_KEY) || '{}')); } catch (e) {}
+  try { state.data = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
+  try { var h = (location.hash || '').slice(1); if (['cantos', 'anuncios', 'anunciantes'].indexOf(h) >= 0) state.tab = h; } catch (e) {}
+
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, attrs, kids) {
+    var n = document.createElement(tag);
+    if (attrs) for (var k in attrs) {
+      if (attrs[k] == null || attrs[k] === false) continue;
+      if (k === 'class') n.className = attrs[k];
+      else if (k === 'text') n.textContent = attrs[k];
+      else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), attrs[k]);
+      else n.setAttribute(k, attrs[k] === true ? '' : attrs[k]);
+    }
+    (kids || []).forEach(function (c) { if (c != null && c !== false) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function savePrefs() { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) {} applyPrefs(); }
+  function applyPrefs() {
+    document.documentElement.style.setProperty('--fs', prefs.fs + 'px');
+    if (prefs.theme === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', prefs.theme);
+    var dark = prefs.theme === 'dark' || (prefs.theme === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', dark ? '#0F1217' : '#8A1C3A');
+  }
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  function today() { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function longDate(s) {
+    var p = String(s || '').split('-').map(Number); if (!p[0]) return '';
+    var t = new Date(p[0], p[1] - 1, p[2]).toLocaleDateString('es', { weekday: 'long', day: 'numeric', month: 'long' });
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  function hhmm(iso) { if (!iso) return ''; var d = new Date(iso); return d.toLocaleDateString('es', { day: 'numeric', month: 'short' }) + ', ' + d.toLocaleTimeString('es', { hour: '2-digit', minute: '2-digit' }); }
+
+  // Lista a mostrar: la que eligió el coro; si no, la de hoy; si no, la próxima; si no, la última.
+  function pickDefault(d) {
+    var ls = (d && d.listas) || []; if (!ls.length) return null;
+    var t = today(), i;
+    if (d.pin) for (i = 0; i < ls.length; i++) if (ls[i].id === d.pin) return ls[i];
+    for (i = 0; i < ls.length; i++) if (ls[i].fecha === t) return ls[i];
+    for (i = 0; i < ls.length; i++) if (ls[i].fecha > t) return ls[i];
+    return ls[ls.length - 1];
+  }
+  function currentList() {
+    var ls = (state.data && state.data.listas) || [];
+    for (var i = 0; i < ls.length; i++) if (ls[i].id === state.listId) return ls[i];
+    return pickDefault(state.data);
+  }
+  function activeAds() {
+    var t = today();
+    var a = ((state.data && state.data.anuncios) || []).filter(function (x) { return !x.hasta || x.hasta >= t; });
+    return a.filter(function (x) { return x.destacado; }).concat(a.filter(function (x) { return !x.destacado; }));
+  }
+
+  /* ── Pantallas ─────────────────────────────── */
+  function viewCantos() {
+    var main = $('main'); var d = state.data; var l = currentList();
+    $('title').textContent = l ? l.nombre : 'Cantos de la Misa';
+    if (!d) { main.appendChild(el('div', { class: 'card empty' }, [el('p', { text: state.loading ? 'Cargando los cantos…' : 'No se pudieron cargar los cantos. Revisá la conexión a internet y volvé a intentar.' }), !state.loading && el('button', { class: 'btn primary', type: 'button', onclick: function () { load(true); } }, ['Reintentar'])])); return; }
+    if (!l) { main.appendChild(el('div', { class: 'card empty' }, [el('h2', { text: 'Todavía no hay cantos' }), el('p', { class: 'muted', text: 'Cuando el coro elija los cantos de la próxima Misa, aparecen acá.' })])); return; }
+    var box = el('div', { class: 'stack' });
+    box.appendChild(el('p', { class: 'muted', style: 'margin:-6px 0 0', text: longDate(l.fecha) }));
+    var others = (d.listas || []).filter(function (x) { return x.fecha >= today() || x.id === l.id; });
+    if (others.length > 1) {
+      var sel = el('select', { class: 'field', 'aria-label': 'Elegí tu Misa', onchange: function (e) { state.listId = e.target.value; render(); window.scrollTo(0, 0); } },
+        others.map(function (x) { return el('option', { value: x.id, selected: x.id === l.id, text: (longDate(x.fecha) || 'Sin fecha') + ' · ' + x.nombre }); }));
+      box.appendChild(sel);
+    }
+    var tb = el('div', { class: 'toolbar' }, [
+      el('div', { class: 'row' }, [
+        el('button', { class: 'btn', type: 'button', 'aria-label': 'Letra más chica', onclick: function () { prefs.fs = Math.max(15, prefs.fs - 2); savePrefs(); } }, ['A−']),
+        el('button', { class: 'btn', type: 'button', 'aria-label': 'Letra más grande', onclick: function () { prefs.fs = Math.min(40, prefs.fs + 2); savePrefs(); } }, ['A+']),
+      ]),
+      el('div', { class: 'row' }, [
+        el('button', { class: 'btn', type: 'button', 'aria-label': 'Cambiar entre modo día y noche', title: 'Modo día / noche', onclick: cycleTheme }, [themeLabel()]),
+        'wakeLock' in navigator && el('button', { class: 'btn', type: 'button', 'aria-pressed': prefs.awake ? 'true' : 'false', title: 'Que la pantalla no se apague', onclick: function () { prefs.awake = !prefs.awake; savePrefs(); wake(); render(); } }, [prefs.awake ? 'Pantalla encendida' : 'Pantalla']),
+      ]),
+    ]);
+    box.appendChild(tb);
+    if (l.cantos.length > 1) {
+      box.appendChild(el('div', { class: 'chips', role: 'navigation', 'aria-label': 'Ir al canto' }, l.cantos.map(function (c, i) {
+        return el('button', { class: 'chip', type: 'button', onclick: function () { var t = $('canto-' + i); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, [(c.momento ? c.momento + ': ' : '') + c.titulo]);
+      })));
+    }
+    if (!l.cantos.length) box.appendChild(el('div', { class: 'card empty' }, [el('p', { class: 'muted', text: 'El coro todavía no cargó los cantos de esta Misa.' })]));
+    l.cantos.forEach(function (c, i) {
+      var ly = el('div', { class: 'lyrics' });
+      (c.letra || []).forEach(function (b) {
+        if (b[0] === 'g') ly.appendChild(el('div', { class: 'g' }));
+        else if (b[0] === 't') ly.appendChild(el('p', { class: 't', text: b[1] }));
+        else ly.appendChild(el('p', { class: b[2] ? 'c' : null, text: b[1] }));
+      });
+      box.appendChild(el('article', { class: 'card song', id: 'canto-' + i }, [
+        c.momento && el('p', { class: 'moment', text: c.momento }),
+        el('h2', { text: c.titulo }),
+        c.autor && el('p', { class: 'muted small', style: 'margin:.2em 0 0', text: c.autor }),
+        ly,
+      ]));
+    });
+    var ads = activeAds();
+    if (ads.length) box.appendChild(el('button', { class: 'btn', type: 'button', onclick: function () { go('anuncios'); } }, ['Ver ' + ads.length + (ads.length === 1 ? ' anuncio de la parroquia' : ' anuncios de la parroquia')]));
+    main.appendChild(box);
+  }
+  function viewAnuncios() {
+    var main = $('main'); $('title').textContent = 'Anuncios';
+    var a = activeAds();
+    if (!state.data) { main.appendChild(el('div', { class: 'card empty' }, [el('p', { text: state.loading ? 'Cargando…' : 'Sin conexión. Volvé a intentar en un rato.' })])); return; }
+    if (!a.length) { main.appendChild(el('div', { class: 'card empty' }, [el('h2', { text: 'No hay anuncios por ahora' }), el('p', { class: 'muted', text: 'Las novedades de la parroquia van a aparecer acá.' })])); return; }
+    var box = el('div', { class: 'stack' });
+    a.forEach(function (x) {
+      box.appendChild(el('article', { class: 'card ad' + (x.destacado ? ' featured' : '') }, [
+        x.destacado && el('p', { class: 'moment', text: 'Destacado' }),
+        x.titulo && el('h2', { text: x.titulo }),
+        x.texto && el('p', { text: x.texto }),
+      ]));
+    });
+    main.appendChild(box);
+  }
+  function digits(s) { return String(s || '').replace(/[^\d+]/g, ''); }
+  function viewAnunciantes() {
+    var main = $('main'); $('title').textContent = 'Anunciantes';
+    var a = (state.data && state.data.anunciantes) || [];
+    if (!a.length) { main.appendChild(el('div', { class: 'card empty' }, [el('h2', { text: 'Todavía no hay anunciantes' }), el('p', { class: 'muted', text: 'Acá van a aparecer los comercios y personas que acompañan a la parroquia.' })])); return; }
+    var box = el('div', { class: 'stack' }, [el('p', { class: 'muted', style: 'margin:-6px 0 0', text: 'Gracias a quienes acompañan a nuestra comunidad.' })]);
+    a.forEach(function (x) {
+      var wa = digits(x.whatsapp).replace(/^\+/, '');
+      var link = /^https?:\/\//i.test(x.enlace || '') ? x.enlace : '';
+      var img = /^data:image\/|^https:\/\//.test(x.imagen || '') ? el('img', { src: x.imagen, alt: '' }) : el('div', { class: 'ph', 'aria-hidden': 'true', text: (x.nombre || '?').trim().charAt(0).toUpperCase() });
+      box.appendChild(el('article', { class: 'card' }, [
+        el('div', { class: 'sponsor' }, [img, el('div', { style: 'min-width:0;flex:1' }, [
+          el('h2', { text: x.nombre }),
+          x.rubro && el('p', { class: 'muted', style: 'margin:.15em 0 0', text: x.rubro }),
+          x.texto && el('p', { style: 'margin:.4em 0 0;white-space:pre-wrap;line-height:1.4', text: x.texto }),
+        ])]),
+        (x.telefono || wa || link) && el('div', { class: 'row', style: 'margin-top:12px' }, [
+          x.telefono && el('a', { class: 'btn', href: 'tel:' + digits(x.telefono) }, ['Llamar']),
+          wa && el('a', { class: 'btn', href: 'https://wa.me/' + wa, target: '_blank', rel: 'noopener' }, ['WhatsApp']),
+          link && el('a', { class: 'btn', href: link, target: '_blank', rel: 'noopener' }, ['Visitar']),
+        ]),
+      ]));
+    });
+    main.appendChild(box);
+  }
+  function themeLabel() { return prefs.theme === 'dark' ? 'Noche' : prefs.theme === 'light' ? 'Día' : 'Auto'; }
+  function cycleTheme() { prefs.theme = prefs.theme === 'auto' ? 'dark' : prefs.theme === 'dark' ? 'light' : 'auto'; savePrefs(); render(); }
+
+  function render() {
+    var d = state.data;
+    $('parroquia').textContent = (d && d.parroquia) || 'Laudate';
+    var st = '';
+    if (state.err && d) st = 'Sin conexión: mostrando lo último que se cargó' + (d.publishedAt ? ' (' + hhmm(d.publishedAt) + ')' : '') + '.';
+    $('status').textContent = st;
+    var main = $('main'); main.textContent = '';
+    if (state.tab === 'anuncios') viewAnuncios(); else if (state.tab === 'anunciantes') viewAnunciantes(); else viewCantos();
+    var btns = document.querySelectorAll('nav.tabs button');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-tab') === state.tab;
+      if (on) btns[i].setAttribute('aria-current', 'page'); else btns[i].removeAttribute('aria-current');
+    }
+  }
+  function go(tab) { state.tab = tab; try { history.replaceState(null, '', '#' + tab); } catch (e) {} render(); window.scrollTo(0, 0); }
+  Array.prototype.forEach.call(document.querySelectorAll('nav.tabs button'), function (b) { b.addEventListener('click', function () { go(b.getAttribute('data-tab')); }); });
+
+  /* ── Datos ─────────────────────────────────── */
+  var loadingNow = false;
+  function load(manual) {
+    if (loadingNow) return; loadingNow = true;
+    if (manual) { state.loading = true; render(); }
+    fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) {
+      state.err = ''; state.loading = false;
+      if (d && d.app === 'laudate-fieles') {
+        var changed = !state.data || state.data.publishedAt !== d.publishedAt;
+        state.data = d;
+        try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch (e) {}
+        if (changed) { var y = window.scrollY; render(); window.scrollTo(0, y); }
+      } else if (!state.data) { state.data = { listas: [], anuncios: [], anunciantes: [] }; render(); }
+    }).catch(function () { state.err = 'red'; state.loading = false; render(); })
+      .then(function () { loadingNow = false; });
+  }
+
+  var lock = null;
+  function wake() {
+    if (!('wakeLock' in navigator)) return;
+    if (prefs.awake && document.visibilityState === 'visible' && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }).catch(function () {});
+    if (!prefs.awake && lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { load(); wake(); } });
+  window.addEventListener('online', function () { load(); });
+  if (window.matchMedia) { var mq = matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', applyPrefs); }
+  setInterval(function () { if (document.visibilityState === 'visible') load(); }, 120000);
+
+  applyPrefs(); state.loading = !state.data; render(); load(); wake();
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js', { scope: './' }).then(function (r) { r.update(); }).catch(function () {}); });
+  }
+})();
+</script>
+</body>
+</html>
