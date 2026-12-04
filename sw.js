@@ -1,5 +1,5 @@
-// Laudate service worker — versión 06e16490db
-const CACHE = 'laudate-06e16490db';
+// Laudate service worker — versión 38ae382b41
+const CACHE = 'laudate-38ae382b41';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png?v=3', './icons/icon-512.png?v=3', './icons/maskable-512.png?v=3', './icons/apple-touch-icon.png?v=3'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
