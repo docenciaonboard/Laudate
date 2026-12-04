@@ -1,7 +1,7 @@
 {
  "app": "laudate-fieles",
  "format": 1,
- "editadoAt": "2026-12-04T04:51:49.592Z",
+ "editadoAt": "2026-12-04T05:20:45.909Z",
  "parroquia": "Parroquia Ntra Sra del Valle",
  "pin": "l-zce5tk4r6m1",
  "listas": [
@@ -259,76 +259,85 @@
     },
     {
      "momento": "Santo",
-     "titulo": "Santo, santo, santo",
+     "titulo": "Santo (JM)",
      "autor": "",
      "letra": [
       [
        "l",
-       "Santo, santo, santo los cielos te proclaman"
+       "Santo es el Señor mi Dios"
       ],
       [
        "l",
-       "santo, santo, santo es nuestro rey Yavé"
+       "digno de alabanza,"
       ],
       [
        "l",
-       "santo, santo, santo es el que nos redime"
+       "a Él el poder"
       ],
       [
        "l",
-       "//porque mi Dios es santo"
+       "el honor y la gloria (bis)"
+      ],
+      [
+       "g"
       ],
       [
        "l",
-       "la tierra llena de su gloria es. (Bis)"
+       "Hosanna, Hosanna"
       ],
       [
        "l",
-       "//Cielo y tierra pasarán"
+       "Hosanna oh Señor"
       ],
       [
        "l",
-       "mas tu palabra no pasará"
+       "Hosanna, Hosanna"
       ],
       [
        "l",
-       "//Cielo y tierra pasarán"
+       "Hosanna oh Señor"
+      ],
+      [
+       "g"
       ],
       [
        "l",
-       "mas tu palabra no pasará"
+       "Bendito es el que viene"
       ],
       [
        "l",
-       "noooo, noooo, no pasaran"
+       "en nombre del Señor,"
       ],
       [
        "l",
-       "no, no, no, noooo, no, no pasaran"
+       "con todos los santos"
       ],
       [
        "l",
-       "Bendito es el que viene en el nombre del Señor"
+       "cantamos para Él"
+      ],
+      [
+       "g"
       ],
       [
        "l",
-       "dé gloria a Jesucristo el hijo de David"
+       "Hosanna, Hosanna"
       ],
       [
        "l",
-       "hosanna en las alturas a nuestro salvador"
+       "Hosanna oh Señor"
       ],
       [
        "l",
-       "//Bendito es el que viene"
+       "Hosanna, Hosanna"
       ],
       [
        "l",
-       "en el nombre del Señor. (Bis)"
+       "Hosanna oh Señor"
       ],
       [
        "l",
-       "//Cielo y tierra pasarán..."
+       "Nuestro Dios."
       ]
      ]
     },
@@ -528,15 +537,7 @@
    ]
   }
  ],
- "anuncios": [
-  {
-   "id": "a-x0ox04bacwt",
-   "titulo": "Misas de Adviento",
-   "texto": "prueba",
-   "hasta": "2026-12-07",
-   "destacado": true
-  }
- ],
+ "anuncios": [],
  "anunciantes": [],
- "publishedAt": "2026-12-04T04:59:53.717Z"
+ "publishedAt": "2026-12-04T11:19:10.574Z"
 }
