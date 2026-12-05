@@ -17154,7 +17154,7 @@
     {
      "id": "s-ewda1s5vaew",
      "moment": "Ofertorio",
-     "transpose": -3,
+     "transpose": 0,
      "songId": "c-recibe-oh-dios-eterno"
     },
     {
@@ -17183,9 +17183,9 @@
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-04T05:19:31.624Z"
+   "updatedAt": "2026-12-05T18:09:38.612Z"
   }
  ],
  "borradas": {},
- "publishedAt": "2026-12-05T18:02:29.569Z"
+ "publishedAt": "2026-12-05T18:09:42.961Z"
 }
