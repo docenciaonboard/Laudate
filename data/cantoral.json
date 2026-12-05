@@ -17172,7 +17172,7 @@
     {
      "id": "s-ziwlql6wlk0",
      "moment": "Comunión",
-     "transpose": -2,
+     "transpose": 0,
      "songId": "c-alma-misionera"
     },
     {
@@ -17183,9 +17183,9 @@
     }
    ],
    "createdAt": "2026-12-03T00:08:41.785Z",
-   "updatedAt": "2026-12-05T18:09:38.612Z"
+   "updatedAt": "2026-12-05T18:12:50.669Z"
   }
  ],
  "borradas": {},
- "publishedAt": "2026-12-05T18:12:02.821Z"
+ "publishedAt": "2026-12-05T18:12:55.427Z"
 }
