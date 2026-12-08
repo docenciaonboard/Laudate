@@ -17129,16 +17129,23 @@
  ],
  "setlists": [
   {
-   "id": "l-3bx2aruavtc",
    "name": "Inmaculada Concepción ",
    "date": "2026-12-08",
-   "items": [],
+   "id": "l-3bx2aruavtc",
+   "items": [
+    {
+     "id": "s-nlklfjlcxrn",
+     "songId": "s-gvnahquaxzy",
+     "moment": "Entrada",
+     "transpose": 0
+    }
+   ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T16:38:35.245Z"
+   "updatedAt": "2026-12-08T17:35:43.859Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T16:38:39.228Z"
+ "publishedAt": "2026-12-08T17:35:48.505Z"
 }
