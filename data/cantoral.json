@@ -17134,12 +17134,6 @@
    "id": "l-3bx2aruavtc",
    "items": [
     {
-     "id": "s-fg42yymltmx",
-     "songId": "s-o6kx8ms8zb7",
-     "moment": "Entrada",
-     "transpose": 0
-    },
-    {
      "id": "s-n9vv7y6cw6c",
      "moment": "Salida",
      "transpose": 0,
@@ -17171,11 +17165,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:10:38.025Z"
+   "updatedAt": "2026-12-08T18:11:26.201Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:10:44.780Z"
+ "publishedAt": "2026-12-08T18:11:31.147Z"
 }
