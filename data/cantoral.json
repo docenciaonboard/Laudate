@@ -17140,6 +17140,18 @@
      "songId": "s-o6kx8ms8zb7"
     },
     {
+     "id": "s-swhmx7m1wmb",
+     "songId": "s-xbhoc26gryp",
+     "moment": "Perdón",
+     "transpose": 0
+    },
+    {
+     "id": "s-z4h0aaq1y7h",
+     "songId": "s-xbhoc26gryp",
+     "moment": "Perdón",
+     "transpose": 0
+    },
+    {
      "id": "s-n9vv7y6cw6c",
      "moment": "Salida",
      "transpose": 0,
@@ -17165,11 +17177,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:19:12.379Z"
+   "updatedAt": "2026-12-08T18:23:10.445Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:19:16.925Z"
+ "publishedAt": "2026-12-08T18:23:14.802Z"
 }
