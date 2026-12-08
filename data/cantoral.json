@@ -17166,7 +17166,7 @@
     {
      "id": "s-07rmictha9l",
      "moment": "Salida",
-     "transpose": 0,
+     "transpose": -2,
      "songId": "c-la-elegida"
     }
    ],
@@ -17177,5 +17177,5 @@
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T19:07:29.666Z"
+ "publishedAt": "2026-12-08T23:28:40.978Z"
 }
