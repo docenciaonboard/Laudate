@@ -17150,14 +17150,20 @@
      "songId": "c-gloria-a-dios",
      "moment": "Gloria",
      "transpose": 0
+    },
+    {
+     "id": "s-zeos5reeqge",
+     "songId": "c-gloria-a-dios-gloria-a-dios-gloria-a",
+     "moment": "Gloria",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:36:35.321Z"
+   "updatedAt": "2026-12-08T17:37:07.695Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:36:39.298Z"
+ "publishedAt": "2026-12-08T17:37:11.628Z"
 }
