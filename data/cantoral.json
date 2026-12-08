@@ -17137,7 +17137,7 @@
      "id": "s-vt5vf33niav",
      "songId": "s-o6kx8ms8zb7",
      "moment": "Entrada",
-     "transpose": 0
+     "transpose": -4
     },
     {
      "id": "s-163u0pynjna",
@@ -17189,5 +17189,5 @@
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:12:04.065Z"
+ "publishedAt": "2026-12-08T18:12:37.113Z"
 }
