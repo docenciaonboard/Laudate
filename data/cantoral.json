@@ -17135,21 +17135,9 @@
    "items": [
     {
      "id": "s-vt5vf33niav",
-     "songId": "s-o6kx8ms8zb7",
      "moment": "Entrada",
-     "transpose": -4
-    },
-    {
-     "id": "s-163u0pynjna",
-     "songId": "s-o6kx8ms8zb7",
-     "moment": "Entrada",
-     "transpose": 0
-    },
-    {
-     "id": "s-kto3qqankq8",
-     "songId": "s-o6kx8ms8zb7",
-     "moment": "Entrada",
-     "transpose": 0
+     "transpose": -4,
+     "songId": "s-o6kx8ms8zb7"
     },
     {
      "id": "s-n9vv7y6cw6c",
@@ -17183,11 +17171,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:11:59.792Z"
+   "updatedAt": "2026-12-08T18:13:56.704Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:12:37.113Z"
+ "publishedAt": "2026-12-08T18:14:01.918Z"
 }
