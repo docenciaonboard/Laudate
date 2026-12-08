@@ -17134,12 +17134,6 @@
    "id": "l-3bx2aruavtc",
    "items": [
     {
-     "id": "s-4vblypjw8j0",
-     "moment": "Entrada",
-     "transpose": 0,
-     "songId": "s-o6kx8ms8zb7"
-    },
-    {
      "id": "s-n9vv7y6cw6c",
      "moment": "Salida",
      "transpose": 0,
@@ -17165,17 +17159,17 @@
     },
     {
      "id": "s-07rmictha9l",
-     "songId": "c-la-elegida",
      "moment": "Salida",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-la-elegida"
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:07:06.297Z"
+   "updatedAt": "2026-12-08T18:08:25.792Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:07:10.467Z"
+ "publishedAt": "2026-12-08T18:08:29.741Z"
 }
