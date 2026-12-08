@@ -17156,14 +17156,20 @@
      "songId": "c-gloria-a-dios-gloria-a-dios-gloria-a",
      "moment": "Gloria",
      "transpose": 0
+    },
+    {
+     "id": "s-lewqvp9fs8j",
+     "songId": "c-al-altar-del-senor",
+     "moment": "Ofertorio",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:37:07.695Z"
+   "updatedAt": "2026-12-08T17:37:56.659Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:37:11.628Z"
+ "publishedAt": "2026-12-08T17:38:01.211Z"
 }
