@@ -17138,14 +17138,20 @@
      "songId": "s-gvnahquaxzy",
      "moment": "Entrada",
      "transpose": 0
+    },
+    {
+     "id": "s-an8fqkudnpy",
+     "songId": "c-senor-ten-piedad-marcos-lopez",
+     "moment": "Perdón",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:35:43.859Z"
+   "updatedAt": "2026-12-08T17:36:17.494Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:35:48.505Z"
+ "publishedAt": "2026-12-08T17:36:21.907Z"
 }
