@@ -17135,15 +17135,21 @@
    "items": [
     {
      "id": "s-4vblypjw8j0",
-     "songId": "s-o6kx8ms8zb7",
      "moment": "Entrada",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "s-o6kx8ms8zb7"
     },
     {
      "id": "s-an8fqkudnpy",
      "moment": "Perdón",
      "transpose": 0,
      "songId": "c-senor-ten-piedad-marcos-lopez"
+    },
+    {
+     "id": "s-7ctoevz9k0x",
+     "songId": "c-al-altar-del-senor",
+     "moment": "Ofertorio",
+     "transpose": 0
     },
     {
      "id": "s-2ikcawmmv3c",
@@ -17153,11 +17159,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:50:44.269Z"
+   "updatedAt": "2026-12-08T18:01:05.698Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:50:48.149Z"
+ "publishedAt": "2026-12-08T18:01:09.845Z"
 }
