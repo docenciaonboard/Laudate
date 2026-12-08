@@ -17141,9 +17141,9 @@
     },
     {
      "id": "s-n9vv7y6cw6c",
-     "songId": "s-gvnahquaxzy",
      "moment": "Salida",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "s-gvnahquaxzy"
     },
     {
      "id": "s-an8fqkudnpy",
@@ -17162,14 +17162,20 @@
      "moment": "Comunión",
      "transpose": 0,
      "songId": "s-tkyjsuot5nc"
+    },
+    {
+     "id": "s-07rmictha9l",
+     "songId": "c-la-elegida",
+     "moment": "Salida",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:03:51.598Z"
+   "updatedAt": "2026-12-08T18:07:06.297Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:03:55.617Z"
+ "publishedAt": "2026-12-08T18:07:10.467Z"
 }
