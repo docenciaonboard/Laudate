@@ -125,6 +125,97 @@
      ]
     },
     {
+     "momento": "Ofertorio",
+     "titulo": "Al altar del Señor",
+     "autor": "",
+     "letra": [
+      [
+       "l",
+       "Al altar del Señor vamos con amor,"
+      ],
+      [
+       "l",
+       "a entregar al señor lo que el nos dio."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Pan le traemos, trigo de Dios,"
+      ],
+      [
+       "l",
+       "Para la mesa que El nos preparo."
+      ],
+      [
+       "l",
+       "Vino traemos, viña de Dios,"
+      ],
+      [
+       "l",
+       "Para la fiesta de la comunión."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Luces traemos para alumbrar"
+      ],
+      [
+       "l",
+       "La mesa santa de nuestro altar."
+      ],
+      [
+       "l",
+       "Flores traemos para alegrar"
+      ],
+      [
+       "l",
+       "Esta comida de la amistad."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Ropa y comida, juguetes también,"
+      ],
+      [
+       "l",
+       "Libros, remedios son para El."
+      ],
+      [
+       "l",
+       "En los que sufren Cristo esta,"
+      ],
+      [
+       "l",
+       "darle queremos lo que El nos da."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Hoy nuestros juegos, nuestro dolor,"
+      ],
+      [
+       "l",
+       "Nuestros estudios traemos al Señor."
+      ],
+      [
+       "l",
+       "Toda la vida vamos a dar"
+      ],
+      [
+       "l",
+       "Para la ofrenda de Cristo en el altar."
+      ]
+     ]
+    },
+    {
      "momento": "Comunión",
      "titulo": "Canto de María comunion",
      "autor": "",
@@ -205,5 +296,5 @@
  ],
  "anuncios": [],
  "anunciantes": [],
- "publishedAt": "2026-12-08T17:50:47.945Z"
+ "publishedAt": "2026-12-08T18:01:09.425Z"
 }
