@@ -17141,15 +17141,9 @@
     },
     {
      "id": "s-swhmx7m1wmb",
-     "songId": "s-xbhoc26gryp",
      "moment": "Perdón",
-     "transpose": 0
-    },
-    {
-     "id": "s-z4h0aaq1y7h",
-     "songId": "s-xbhoc26gryp",
-     "moment": "Perdón",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "s-xbhoc26gryp"
     },
     {
      "id": "s-n9vv7y6cw6c",
@@ -17166,7 +17160,7 @@
     {
      "id": "s-2ikcawmmv3c",
      "moment": "Comunión",
-     "transpose": 0,
+     "transpose": 3,
      "songId": "s-tkyjsuot5nc"
     },
     {
@@ -17177,11 +17171,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:23:10.445Z"
+   "updatedAt": "2026-12-08T18:23:16.494Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:23:14.802Z"
+ "publishedAt": "2026-12-08T18:36:15.413Z"
 }
