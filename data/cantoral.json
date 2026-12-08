@@ -17144,14 +17144,20 @@
      "songId": "c-senor-ten-piedad-marcos-lopez",
      "moment": "Perdón",
      "transpose": 0
+    },
+    {
+     "id": "s-jr0eo8oe1h5",
+     "songId": "c-gloria-a-dios",
+     "moment": "Gloria",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:36:17.494Z"
+   "updatedAt": "2026-12-08T17:36:35.321Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:36:21.907Z"
+ "publishedAt": "2026-12-08T17:36:39.298Z"
 }
