@@ -17146,12 +17146,6 @@
      "songId": "s-xbhoc26gryp"
     },
     {
-     "id": "s-n9vv7y6cw6c",
-     "moment": "Salida",
-     "transpose": 0,
-     "songId": "s-gvnahquaxzy"
-    },
-    {
      "id": "s-7ctoevz9k0x",
      "moment": "Ofertorio",
      "transpose": 0,
@@ -17160,8 +17154,14 @@
     {
      "id": "s-2ikcawmmv3c",
      "moment": "Comunión",
-     "transpose": 1,
+     "transpose": 0,
      "songId": "s-tkyjsuot5nc"
+    },
+    {
+     "id": "s-n9vv7y6cw6c",
+     "moment": "Salida",
+     "transpose": 0,
+     "songId": "s-gvnahquaxzy"
     },
     {
      "id": "s-07rmictha9l",
@@ -17171,11 +17171,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:23:16.494Z"
+   "updatedAt": "2026-12-08T19:07:04.920Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:38:30.811Z"
+ "publishedAt": "2026-12-08T19:07:09.015Z"
 }
