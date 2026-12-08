@@ -17146,36 +17146,18 @@
      "songId": "c-senor-ten-piedad-marcos-lopez"
     },
     {
-     "id": "s-jr0eo8oe1h5",
-     "moment": "Gloria",
-     "transpose": 0,
-     "songId": "c-gloria-a-dios"
-    },
-    {
-     "id": "s-zeos5reeqge",
-     "moment": "Gloria",
-     "transpose": 0,
-     "songId": "c-gloria-a-dios-gloria-a-dios-gloria-a"
-    },
-    {
-     "id": "s-lewqvp9fs8j",
-     "moment": "Ofertorio",
-     "transpose": 0,
-     "songId": "c-al-altar-del-senor"
-    },
-    {
      "id": "s-2ikcawmmv3c",
-     "songId": "s-tkyjsuot5nc",
      "moment": "Comunión",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "s-tkyjsuot5nc"
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T17:43:26.952Z"
+   "updatedAt": "2026-12-08T17:49:30.713Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T17:43:31.494Z"
+ "publishedAt": "2026-12-08T17:49:35.290Z"
 }
