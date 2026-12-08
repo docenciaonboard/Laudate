@@ -17142,7 +17142,7 @@
     {
      "id": "s-n9vv7y6cw6c",
      "songId": "s-gvnahquaxzy",
-     "moment": "Entrada",
+     "moment": "Salida",
      "transpose": 0
     },
     {
@@ -17165,11 +17165,11 @@
     }
    ],
    "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T18:03:41.412Z"
+   "updatedAt": "2026-12-08T18:03:51.598Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
  },
- "publishedAt": "2026-12-08T18:03:45.496Z"
+ "publishedAt": "2026-12-08T18:03:55.617Z"
 }
