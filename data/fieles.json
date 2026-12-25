@@ -9,10 +9,64 @@
    "id": "l-1d9g9fp9tor",
    "nombre": "Misa navidad",
    "fecha": "2026-12-25",
-   "cantos": []
+   "cantos": [
+    {
+     "momento": "Entrada",
+     "titulo": "Vamos pastorcillos",
+     "autor": "",
+     "letra": [
+      [
+       "l",
+       "Vamos pastorcillos,"
+      ],
+      [
+       "l",
+       "Vamos a Belén"
+      ],
+      [
+       "l",
+       "Que en Belén acaba,"
+      ],
+      [
+       "l",
+       "Jesús de nacer."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Vamos pastorcillos, vamos a Belén"
+      ],
+      [
+       "l",
+       "Que Dios ha nacido para nuestro bien."
+      ],
+      [
+       "l",
+       "Esta feliz nueva debemos honrar"
+      ],
+      [
+       "l",
+       "Y llenos de gozo a Dios alabar."
+      ],
+      [
+       "g"
+      ],
+      [
+       "l",
+       "Suenen las campanas, cante el corazón"
+      ],
+      [
+       "l",
+       "Todos a ser buenos que Cristo nació."
+      ]
+     ]
+    }
+   ]
   }
  ],
  "anuncios": [],
  "anunciantes": [],
- "publishedAt": "2026-12-25T05:12:14.518Z"
+ "publishedAt": "2026-12-25T05:17:43.432Z"
 }
