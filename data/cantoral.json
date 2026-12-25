@@ -17144,15 +17144,21 @@
      "songId": "s-xbhoc26gryp",
      "moment": "Perdón",
      "transpose": 0
+    },
+    {
+     "id": "s-ycgyy3kjmym",
+     "songId": "c-gloria-i",
+     "moment": "Gloria",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-25T05:11:52.971Z",
-   "updatedAt": "2026-12-25T05:18:31.169Z"
+   "updatedAt": "2026-12-25T05:19:30.815Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z",
   "l-3bx2aruavtc": "2026-12-25T05:11:51.593Z"
  },
- "publishedAt": "2026-12-25T05:18:36.420Z"
+ "publishedAt": "2026-12-25T05:19:36.244Z"
 }
