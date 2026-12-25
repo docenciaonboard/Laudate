@@ -17135,24 +17135,30 @@
    "items": [
     {
      "id": "s-3ngysjvh8dq",
-     "songId": "c-vamos-pastorcillos",
      "moment": "Entrada",
-     "transpose": 0
+     "transpose": 0,
+     "songId": "c-vamos-pastorcillos"
     },
     {
      "id": "s-wh9fz0iicxt",
-     "songId": "s-xbhoc26gryp",
      "moment": "Perdón",
+     "transpose": 0,
+     "songId": "s-xbhoc26gryp"
+    },
+    {
+     "id": "s-y80cqb2urkk",
+     "songId": "c-sos-camino-verdad-y-vida",
+     "moment": "Comunión",
      "transpose": 0
     }
    ],
    "createdAt": "2026-12-25T05:11:52.971Z",
-   "updatedAt": "2026-12-25T05:20:47.218Z"
+   "updatedAt": "2026-12-25T05:28:10.004Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z",
   "l-3bx2aruavtc": "2026-12-25T05:11:51.593Z"
  },
- "publishedAt": "2026-12-25T05:20:53.066Z"
+ "publishedAt": "2026-12-25T05:28:15.956Z"
 }
