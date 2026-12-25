@@ -4,8 +4,15 @@
  "editadoAt": "2026-12-04T05:20:45.909Z",
  "parroquia": "Parroquia Ntra Sra del Valle",
  "pin": "",
- "listas": [],
+ "listas": [
+  {
+   "id": "l-1d9g9fp9tor",
+   "nombre": "Misa dominical",
+   "fecha": "2026-12-27",
+   "cantos": []
+  }
+ ],
  "anuncios": [],
  "anunciantes": [],
- "publishedAt": "2026-12-25T05:11:36.619Z"
+ "publishedAt": "2026-12-25T05:11:56.735Z"
 }
