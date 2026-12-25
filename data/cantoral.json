@@ -17129,53 +17129,17 @@
  ],
  "setlists": [
   {
-   "name": "Inmaculada Concepción ",
-   "date": "2026-12-08",
-   "id": "l-3bx2aruavtc",
-   "items": [
-    {
-     "id": "s-vt5vf33niav",
-     "moment": "Entrada",
-     "transpose": -4,
-     "songId": "s-o6kx8ms8zb7"
-    },
-    {
-     "id": "s-swhmx7m1wmb",
-     "moment": "Perdón",
-     "transpose": 0,
-     "songId": "s-xbhoc26gryp"
-    },
-    {
-     "id": "s-7ctoevz9k0x",
-     "moment": "Ofertorio",
-     "transpose": 0,
-     "songId": "c-al-altar-del-senor"
-    },
-    {
-     "id": "s-2ikcawmmv3c",
-     "moment": "Comunión",
-     "transpose": 0,
-     "songId": "s-tkyjsuot5nc"
-    },
-    {
-     "id": "s-n9vv7y6cw6c",
-     "moment": "Comunión",
-     "transpose": 5,
-     "songId": "s-gvnahquaxzy"
-    },
-    {
-     "id": "s-07rmictha9l",
-     "moment": "Salida",
-     "transpose": -2,
-     "songId": "c-la-elegida"
-    }
-   ],
-   "createdAt": "2026-12-08T16:38:08.784Z",
-   "updatedAt": "2026-12-08T19:07:25.711Z"
+   "id": "l-1d9g9fp9tor",
+   "name": "Misa dominical",
+   "date": "2026-12-27",
+   "items": [],
+   "createdAt": "2026-12-25T05:11:52.971Z",
+   "updatedAt": "2026-12-25T05:11:52.972Z"
   }
  ],
  "borradas": {
-  "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z"
+  "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z",
+  "l-3bx2aruavtc": "2026-12-25T05:11:51.593Z"
  },
- "publishedAt": "2026-12-09T00:41:10.049Z"
+ "publishedAt": "2026-12-25T05:11:57.878Z"
 }
