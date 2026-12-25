@@ -17130,16 +17130,16 @@
  "setlists": [
   {
    "id": "l-1d9g9fp9tor",
-   "name": "Misa dominical",
-   "date": "2026-12-27",
+   "name": "Misa navidad",
+   "date": "2026-12-25",
    "items": [],
    "createdAt": "2026-12-25T05:11:52.971Z",
-   "updatedAt": "2026-12-25T05:11:52.972Z"
+   "updatedAt": "2026-12-25T05:12:10.616Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z",
   "l-3bx2aruavtc": "2026-12-25T05:11:51.593Z"
  },
- "publishedAt": "2026-12-25T05:11:57.878Z"
+ "publishedAt": "2026-12-25T05:12:15.442Z"
 }
