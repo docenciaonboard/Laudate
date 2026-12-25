@@ -17150,15 +17150,21 @@
      "songId": "c-sos-camino-verdad-y-vida",
      "moment": "Comunión",
      "transpose": 0
+    },
+    {
+     "id": "s-ybl4e1uxcbc",
+     "songId": "c-santa-maria-del-camino",
+     "moment": "Salida",
+     "transpose": 0
     }
    ],
    "createdAt": "2026-12-25T05:11:52.971Z",
-   "updatedAt": "2026-12-25T05:28:10.004Z"
+   "updatedAt": "2026-12-25T05:30:10.200Z"
   }
  ],
  "borradas": {
   "l-zce5tk4r6m1": "2026-12-08T16:38:07.205Z",
   "l-3bx2aruavtc": "2026-12-25T05:11:51.593Z"
  },
- "publishedAt": "2026-12-25T05:28:15.956Z"
+ "publishedAt": "2026-12-25T05:30:15.408Z"
 }
